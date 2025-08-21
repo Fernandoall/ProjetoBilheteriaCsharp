@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kaik\\Documents\\Visual Studio 2022 Projetos\\Bilheteria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5989A85-BBB5-4994-9A25-69B4B4E76CD9}|Bilheteria\\Bilheteria.csproj|c:\\users\\kaik\\documents\\visual studio 2022 projetos\\bilheteria\\bilheteria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5989A85-BBB5-4994-9A25-69B4B4E76CD9}|Bilheteria\\Bilheteria.csproj|solutionrelative:bilheteria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5989A85-BBB5-4994-9A25-69B4B4E76CD9}|Bilheteria\\Bilheteria.csproj|C:\\Users\\Kaik\\Documents\\Visual Studio 2022 Projetos\\Bilheteria\\bilheteria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5989A85-BBB5-4994-9A25-69B4B4E76CD9}|Bilheteria\\Bilheteria.csproj|solutionrelative:bilheteria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Kaik\\Documents\\Visual Studio 2022 Projetos\\Bilheteria\\Bilheteria\\Form1.cs",
+              "RelativeDocumentMoniker": "Bilheteria\\Form1.cs",
+              "ToolTip": "C:\\Users\\Kaik\\Documents\\Visual Studio 2022 Projetos\\Bilheteria\\Bilheteria\\Form1.cs*",
+              "RelativeToolTip": "Bilheteria\\Form1.cs*",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAuwG0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T00:49:14.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kaik\\Documents\\Visual Studio 2022 Projetos\\Bilheteria\\Bilheteria\\Form1.cs",
+              "RelativeDocumentMoniker": "Bilheteria\\Form1.cs",
+              "ToolTip": "C:\\Users\\Kaik\\Documents\\Visual Studio 2022 Projetos\\Bilheteria\\Bilheteria\\Form1.cs [Design]*",
+              "RelativeToolTip": "Bilheteria\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T00:42:33.41Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
